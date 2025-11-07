@@ -10,6 +10,7 @@ import { LoggerModule } from 'src/lib/logger/logger.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { AuthService } from 'src/modules/auth/services/auth.service';
 import { JwtStrategy } from 'src/modules/auth/services/jwt.strategy';
+import { PitchModule } from './pitch/pitch.module';
 
 @Module({
   imports: [
@@ -20,6 +21,7 @@ import { JwtStrategy } from 'src/modules/auth/services/jwt.strategy';
     SeederModule,
     LoggerModule,
     AuthModule,
+    PitchModule,
   ],
   controllers: [AppController],
   providers: [AppService, AuthService, JwtStrategy],
